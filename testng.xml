@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="shopping">
+<listeners>
+<listener class-name="com.shopping.utilities.Report"></listener>
+</listeners>
+  <test thread-count="5" name="com.shopping.testcase">
+    <classes>
+      <class name="com.shopping.testcase.EcomTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

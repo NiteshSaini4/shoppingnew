@@ -1,0 +1,12 @@
+com\shopping\pageobject\EcomSignIn.class
+com\shopping\utilities\DataDrivernTesting.class
+com\shopping\pageobject\MyFirstAddress.class
+com\shopping\testcase\EcomTest.class
+com\shopping\testcase\BaseClass.class
+com\shopping\pageobject\EcomAddressPage.class
+com\shopping\utilities\ReadConfiguration.class
+com\shopping\utilities\Report.class
+com\shopping\pageobject\EcomProductPage.class
+com\shopping\pageobject\EcomCheckoutPage.class
+com\shopping\pageobject\EcomAccountCreation.class
+com\shopping\testcase\A.class

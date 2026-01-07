@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-07T17:29:06 IST" name="shopping" finished-at="2026-01-07T17:29:44 IST" duration-ms="38239">
+    <groups>
+    </groups>
+    <test started-at="2026-01-07T17:29:06 IST" name="com.shopping.testcase" finished-at="2026-01-07T17:29:44 IST" duration-ms="38239">
+      <class name="com.shopping.testcase.EcomTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:06 IST" name="setup" finished-at="2026-01-07T17:29:07 IST" duration-ms="1265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="SignPage()[pri:0, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:07 IST" name="SignPage" finished-at="2026-01-07T17:29:16 IST" duration-ms="8297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignPage -->
+        <test-method signature="PersonalDetail()[pri:1, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:16 IST" name="PersonalDetail" finished-at="2026-01-07T17:29:23 IST" duration-ms="7555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PersonalDetail -->
+        <test-method signature="Firstaddress()[pri:2, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:23 IST" name="Firstaddress" finished-at="2026-01-07T17:29:24 IST" duration-ms="425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Firstaddress -->
+        <test-method signature="Address()[pri:3, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:24 IST" name="Address" finished-at="2026-01-07T17:29:26 IST" duration-ms="2101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Address -->
+        <test-method signature="Product()[pri:4, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:26 IST" name="Product" finished-at="2026-01-07T17:29:29 IST" duration-ms="2938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Product -->
+        <test-method signature="Chechout()[pri:5, instance:com.shopping.testcase.EcomTest@57c758ac]" started-at="2026-01-07T17:29:29 IST" name="Chechout" finished-at="2026-01-07T17:29:44 IST" duration-ms="15412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Chechout -->
+      </class> <!-- com.shopping.testcase.EcomTest -->
+    </test> <!-- com.shopping.testcase -->
+  </suite> <!-- shopping -->
+</testng-results>
